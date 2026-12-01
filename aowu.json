@@ -178,7 +178,7 @@
 {"name":"🛴推送|播放","key":"push_agent","type":3,"api":"csp_PushAmns","searchable":0,"quickSearch":0,"changeable":0}
 ],
 "lives":[
-{"name":"ysws","type":0,"ua": "okhttp","timeout":25,"changeable":0,"url":"https://heny8643.serv00.net/ysws.txt","epg":"https://epg.cdn.loc.cc?ch={name}&date={date}","logo":"https://reala.deno.dev/logo/{name}.png"}
+{"name":"ysws","type":0,"ua": "okhttp","timeout":25,"changeable":1,"url":"https://heny8643.serv00.net/ysws.txt","epg":"https://epg.cdn.loc.cc?ch={name}&date={date}","logo":"https://reala.deno.dev/logo/{name}.png"}
 
 ],
 "doh":[
