@@ -6,21 +6,11 @@
 //{"name":"🧩热播","key":"Rbys","type":3,"api":"csp_RbysAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":"http://v.rbotv.cn"},
 //{"name":"🧩橘汁","key":"Woshinidie","type":3,"jar":"https://file.icve.com.cn/file_doc/923/89/E6C166A7F2222B95D16551FD2EACFC4E.png;md5;e6c166a7f2222b95d16551fd2eacfc4e","api":"csp_Woshinidie","searchable":1,"quickSearch":1,"changeable":0,"ext":{"host":"","version":"3.0.2.2","abid":"8192","pkg":"com.lxf.snzlcgtzxyx","md5":"47E0EE8D8CD90BA26C736719B9537A13","sha1":"BBFCC851740D2059445327D40013115C6B8A0366","keys":"11GK2we32144LO&hilUITB)FMd1khdaF,OC1A06E197EF10CF3F6058CA7A803B5E","site":"https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt","pub":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB"}},
 {"name":"🧩金牌","key":"JinPai","type":3,"api":"csp_JinPaiAmns","searchable":1,"quickSearch":1,"changeable":0},
-{"name":"🧩荐片","key":"JPian","type":3,"api":"csp_JPianAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":"https://nos.netease.com/youdata-netease/public-utilUpload-ky1PAyMa8zMhSwSbYeoej9.gz"},
+//{"name":"🧩荐片","key":"JPian","type":3,"api":"csp_JPianAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":"https://nos.netease.com/youdata-netease/public-utilUpload-ky1PAyMa8zMhSwSbYeoej9.gz"},
 {"name":"🧩杜北","key":"Dubk","type":3,"api":"csp_DubkAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":"https://nos.netease.com/youdata-netease/public-utilUpload-dETsDhhkydVym6T7qzn7WB.gz"},
-{"name":"🧩伊外","key":"YIys","type":3,"api":"csp_YIysAmns","searchable":1,"quickSearch":1,"changeable":0},
+
 {"key":"qs音乐","name":"qs音乐","type":3,"api":"csp_WebHome","jar":"./webhome.jar","ext":"https://am-4u2.pages.dev/","searchable":0,"changeable":0},
-  {
-      "name": "⭐夏天┃秒播",
-      "key": "NewGrV2",
-      "type": 3,
-      "api": "csp_NewGrV2Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "NewGrV2"
-    },
-  
+
 {"name":"⭐韩剧","key":"Hxq","type":3,"api":"csp_HxqAmns","searchable":1,"quickSearch":1,"changeable":0},
     {
       "name": "📦①线┃秒播",
@@ -112,6 +102,28 @@
       "changeable": 0,
       "ext": "AppV7Xhr"
     },
+
+    {
+      "name": "🚀┃瓜子┃秒播",
+      "key": "Guazi",
+      "type": 3,
+      "api": "csp_GuaziAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "Guazi"
+    },
+
+    {
+      "name": "🚀┃秋天┃秒播",
+      "key": "NewGrV2",
+      "type": 3,
+      "api": "csp_NewGrV2Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "NewGrV2"
+    },
   
    {
       "name": "📦师兄┃秒播",
@@ -123,30 +135,31 @@
       "changeable": 0,
       "ext": "AppV7Dsx"
     },
-    {
-      "name": "📦特狗┃秒播",
-      "key": "AppV6Tg",
-      "type": 3,
-      "api": "csp_AppV6Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "AppV6Tg"
-    },
-  
-{"name":"🐱花海","key":"DMhhz","type":3,"api":"csp_DMhhzAmns","searchable":1,"quickSearch":1,"changeable":0},
-    {
-      "name": "🔗哔嘀┃2K",
-      "key": "Bidys",
-      "type": 3,
-      "api": "csp_BidysAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "Bidys"
-    },
-  
+
 {"name":"🔗厂长","key":"Czzy","type":3,"api":"csp_CzzyAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":{"sites":"https://czzy.top,https://www.4kcz.com,https://www.cz4k.com","filters":""}},
+
+ {
+      "name": "🔥┃经典┃推荐",
+      "key": "Xxxg",
+      "type": 3,
+      "api": "csp_XxxgAmns",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "Xxxg"
+    },
+
+
+  {
+      "name": "⭐夏天┃秒播",
+      "key": "NewGrV2",
+      "type": 3,
+      "api": "csp_NewGrV2Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "ext": "NewGrV2"
+    },
 
 {"name":"🎬豪堪|短剧","key":"HHkk","type":3,"api":"csp_HHkkAmns","searchable":1,"quickSearch":1,"changeable":0,"genre":"shortdrama"},
 {"name":"🎬盒马|短剧","key":"Hema","type":3,"api":"csp_HemaAmns","searchable":1,"quickSearch":1,"changeable":0,"genre":"shortdrama"},
@@ -161,22 +174,6 @@
 {"name":"📖听书|文明","key":"TStzg","type":3,"api":"csp_TStzgAmns","searchable":1,"quickSearch":1,"changeable":0},
 
 
-{"key":"kulao热播影视","name":"💮热播","type":3,"api":"https://gh-proxy.com/https://raw.githubusercontent.com/alantang1977/X/main/py/热播APP.py","searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"timeout":60},
-{"key":"kulao极影4K","name":"💮极影丨4K","type":3,"api":"https://dogpan.com/f/MjZntz/4K免扫码.js","searchable":1,"quickSearch":1,"filterable":1,"ext":"http://cmsyun2.qijiyun.vip/api.php/app/"},
-{"key":"kulao枫叶4K","name":"💮枫叶丨4K","type":3,"api":"https://dogpan.com/f/O7gjCv/枫叶4K.js","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"playable":1},
-//{"key":"kulao瓜子影视","name":"💮瓜子","type":3,"api":"https://mpimg.cn/down.php/055f3cda37e9db69ab09a0857e7f9db8.py"},
-//{"key":"kulao星辰影视","name":"💮星辰","type":3,"api":"http://rihou.cc:88/js/星辰影院.js"},
-//{"key":"kulao枫叶影视","name":"💮枫叶","type":3,"api":"https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/fy.py"},
-{"key":"kulao看剧影视","name":"💮看剧","type":3,"api":"https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/AppToV5.py","ext":"http://43.248.117.123:4680"},
-{"key":"kulao文才影视","name":"💮文才","type":3,"api":"https://dogpan.com/f/P1jos3/文才.py","searchable":1,"quickSearch":1,"filterable":1,"playerType":2,"ext":{"site":"https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"}},
-
-{"key":"kulao独播JS","name":"💮独播丨JS","type":3,"api":"https://dogpan.com/f/R64pc5/独播库.js"},
-{"key":"kulao荐片JS","name":"💮荐片丨JS","type":3,"api":"https://mpimg.cn/down.php/16ba56f7ddd38134bb0725ad63f1f72b.js","style":{"type":"rect","ratio":1.33},"changeable":1},
-//{"key":"kulao山楂","name":"💮山楂丨PY","type":3,"api":"https://dogpan.com/f/NxOrIj/山楂.py","searchable":1,"quickSearch":1,"filterable":1,"order_num":0,"changeable":0},
-{"key":"kulao星芽短剧","name":"💮星芽丨短剧","type":3,"api":"https://dogpan.com/f/RglAh5/星芽.py","searchable":1,"changeable":1,"quickSearch":1,"filterable":1},
-//{"key":"kulao短剧JS","name":"💮短剧丨JS","type":3,"api":"https://mpimg.cn/down.php/93e0decefe3a2ad8949c5fe389d6cab2.js","style":{"type":"rect","ratio":1.33},"changeable":1},
-
-
 //{"name":"⚙️配置|中心","key":"MyConfig","type":3,"api":"csp_AAConfigAmns","searchable":0,"quickSearch":0,"changeable":0},
 
 {"name":"🛴推送|播放","key":"push_agent","type":3,"api":"csp_PushAmns","searchable":0,"quickSearch":0,"changeable":0}
@@ -184,7 +181,7 @@
 "lives":[
 {"name":"ysws","type":0,"ua": "okhttp","timeout":25,"changeable":0,"url":"http://heny8643.serv00.net/ysws.txt","epg":"https://epg.cdn.loc.cc?ch={name}&date={date}","logo":"https://reala.deno.dev/logo/{name}.png"},
 
-{"name":"广东地方","type":0,"ua": "okhttp","playerType":1,"timeout":15,"changeable":0,"url":"https://gh.jasonzeng.dev/https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/组播_广东电信.txt","epg":"https://epg.cdn.loc.cc?ch={name}&date={date}","logo":"https://reala.deno.dev/logo/{name}.png","boot":false}
+{"name":"广东地方","type":0,"ua": "okhttp","playerType":1,"timeout":15,"changeable":0,"url":"https://445569.pages.dev/https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/组播_广东电信.txt","epg":"https://epg.cdn.loc.cc?ch={name}&date={date}","logo":"https://reala.deno.dev/logo/{name}.png","boot":false}
 
 ],
 "doh":[
